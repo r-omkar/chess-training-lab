@@ -1,0 +1,20 @@
+{
+  "name": "chess-training-lab",
+  "version": "1.0.0",
+  "description": "Browser-based rapid chess practice with individual profiles and local game analysis",
+  "scripts": {
+    "test": "node test.mjs",
+    "build": "node build.mjs",
+    "start": "node serve.mjs"
+  },
+  "license": "GPL-3.0-only",
+  "type": "module",
+  "dependencies": {
+    "@fontsource-variable/dm-sans": "^5.3.1",
+    "chess.js": "^1.4.0",
+    "esbuild": "^0.28.2",
+    "lucide": "^1.94.0",
+    "stockfish": "17.1.0"
+  },
+  "private": true
+}

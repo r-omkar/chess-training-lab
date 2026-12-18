@@ -1,0 +1,19 @@
+# Rebuild with npm ci and npm run build
+/node_modules/
+/dist/
+/coverage/
+*.log
+.DS_Store
+.vscode/
+.idea/
+__pycache__/
+*.py[cod]
+# Private local configuration, games and training exports
+.env
+.env.*
+!.env.example
+*.pgn
+/*-????-??-??.json
+/chess-lab-*.json
+/.openai/
+/backups/
